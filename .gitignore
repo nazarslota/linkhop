@@ -1,0 +1,6 @@
+# Cargo build output: binaries, Linkhop.app and the .dmg. With no leading
+# slash this also matches target/ inside a crate built on its own.
+target/
+
+# Folder metadata that Finder writes on macOS.
+.DS_Store
